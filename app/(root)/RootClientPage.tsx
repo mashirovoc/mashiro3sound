@@ -95,7 +95,7 @@ export default function RootClientPage() {
                   className="h-16 px-10 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white gap-3 transition-all text-lg font-bold"
                   asChild
                 >
-                  <Link href="https://distribution.mashiro3.com/mashiro3sound-installer/1.0.0/mashiro3sound-installer.exe">
+                  <Link href="https://distribution.mashiro3.com/mashiro3sound-installer/0.1.0/mashiro3sound-installer.exe">
                     <IoLogoWindows size={24} />
                     Windowsダウンロード
                   </Link>
@@ -183,7 +183,7 @@ export default function RootClientPage() {
                 className="h-16 px-10 rounded-2xl bg-primary text-white gap-3 hover:scale-105 transition-all text-xl font-bold"
                 asChild
               >
-                <Link href="https://distribution.mashiro3.com/mashiro3sound-installer/1.0.0/mashiro3sound-installer.exe">
+                <Link href="https://distribution.mashiro3.com/mashiro3sound-installer/0.1.0/mashiro3sound-installer.exe">
                   <IoLogoWindows size={28} />
                   Windowsダウンロード
                 </Link>
