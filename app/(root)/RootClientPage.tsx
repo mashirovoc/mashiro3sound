@@ -82,7 +82,7 @@ export default function RootClientPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, ease: "easeOut" }}
             >
-              <Badge variant="secondary">v0.1.0 Available Now</Badge>
+              <Badge variant="secondary">v0.1.0-beta Available Now</Badge>
               <h1 className="mt-6 mb-8 text-5xl md:text-7xl font-black tracking-tighter">
                 サウンドを、
                 <br />
